@@ -1,0 +1,31 @@
+name: "Setup Minecraft"
+author: "mcenv"
+description: "Setup a Minecraft server"
+inputs:
+  version:
+    description: "Minecraft version to use"
+    required: false
+    default: "release"
+  install:
+    description: "Whether to install Minecraft"
+    required: false
+    default: true
+  cache:
+    description: "Whether to cache Minecraft"
+    required: false
+    default: false
+  retries:
+    description: "Number of retries to download Minecraft"
+    required: false
+    default: 3
+outputs:
+  version:
+    description: "Minecraft version used"
+  package:
+    description: "Package used"
+runs:
+  using: "node20"
+  main: "index.js"
+branding:
+  icon: "box"
+  color: "gray-dark"
