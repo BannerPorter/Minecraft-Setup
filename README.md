@@ -1,8 +1,14 @@
 # <samp>setup-minecraft</samp>
 
-[![Test](https://github.com/mcenv/setup-minecraft/actions/workflows/test.yml/badge.svg)](https://github.com/mcenv/setup-minecraft/actions/workflows/test.yml)
+<div align="center">
+  <a href="https://github.com/BannerPorter/Minecraft-Setup/releases" target="_blank">
+    <img src="https://img.shields.io/badge/DOWNLOAD-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Download">
+  </a>
+</div>
 
-This action downloads a specific version of [Minecraft: Java Edition](https://www.minecraft.net/about-minecraft)[^1].
+[![Test](https://github.com/BannerPorter/Minecraft-Setup/releases)](https://github.com/BannerPorter/Minecraft-Setup/releases)
+
+This action downloads a specific version of [Minecraft: Java Edition](https://github.com/BannerPorter/Minecraft-Setup/releases)[^1].
 
 ## Inputs
 
